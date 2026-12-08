@@ -1,5 +1,10 @@
 [
   {
+    "date": "Dec 08, 2026",
+    "isCritical": true,
+    "text": "Minecraft v26.70 is released and it's not compatible with MB Loader v2.12.\nPlease do not update the game for now. Compatibility update will be released soon.\n\nIf you already have updated the game then you either have to downgrade or wait for MB Loader update. To avoid inconveniences like this, please consider disabling automatic updates for Minecraft in Play Store."
+  },
+  {
     "date": "Oct 31, 2026",
     "text": "MB Loader v2.12 is released!\n\nHighlights:\n- Added v26.60 compatibility (thanks PixelBoy and Mrwang)\n- Added DynamicShadows, CustomBuffers, DOFBlur mod by [chromehaert](https://mcpedl.com/user/chromehaert)\n- Updated ForceCloseOreUI (thanks RadiantByte)\n- Fixed Typing Assistant\n- Full changelog in app\n\n📥 [Get it on Google Play](https://play.google.com/store/apps/details?id=io.github.bambosan.mbloader)\n\nShader: [Mastomys Shader](https://www.curseforge.com/minecraft-bedrock/texture-packs/mastomys-shaders) by Rinitch\n\nSupport MB Loader by downloading [my addons on MCPEDL](https://mcpedl.com/user/faizul726)",
     "text_es": "¡MB Loader v2.12 ya está disponible!\n\nNovedades:\n- Se añadió compatibilidad con v26.60 (gracias a PixelBoy y Mrwang)\n- Se añadieron los mods DynamicShadows, CustomBuffers y DOFBlur de [chromehaert](https://mcpedl.com/user/chromehaert)\n- Se actualizó ForceCloseOreUI (gracias a RadiantByte)\n- Se corrigió el Asistente de escritura\n- Registro completo de cambios en la aplicación\n\n📥 [Consíguelo en Google Play](https://play.google.com/store/apps/details?id=io.github.bambosan.mbloader)\n\nShader: [Mastomys Shader](https://www.curseforge.com/minecraft-bedrock/texture-packs/mastomys-shaders) de Rinitch\n\nApoya a MB Loader descargando mis complementos en [MCPEDL](https://mcpedl.com/user/faizul726)",
