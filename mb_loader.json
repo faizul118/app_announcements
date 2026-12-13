@@ -1,7 +1,7 @@
 [
   {
     "date": "Dec 13, 2026",
-    "text": "MB Loader v2.13 is released!\n\nHighlights:\n- Added v26.70 compatibility (thanks Loddingglue)\n- Updated ForceCloseOreUI (thanks RadiantByte)\n- Updated DynamicShadows and CustomBuffers\n- DynamicShadows configuration is now category based\n- Full changelog in app\n\n📥 [Get it on Google Play](https://play.google.com/store/apps/details?id=io.github.bambosan.mbloader)\n\nNote: Shaders from v26.60 still work\n\nShader: [Yildirim Shader](https://mcpedl.com/yildirm-shader-rd) by BatmanBinSuparman49\n\nSupport MB Loader by downloading [my addons on MCPEDL](https://mcpedl.com/user/faizul726)",
+    "text": "MB Loader v2.13 is released!\n\nHighlights:\n- Added v26.70 compatibility (thanks Loddingglue)\n- Updated ForceCloseOreUI (thanks RadiantByte)\n- Updated DynamicShadows and CustomBuffers\n- DynamicShadows configuration is now category based\n- Full changelog in app\n\n📥 [Get it on Google Play](https://play.google.com/store/apps/details?id=io.github.bambosan.mbloader)\n\nKnown issue: Scrolling near Launcher Mods in settings with Indonesian language causes app to crash. It will be fixed in next update\n\nNote: Shaders from v26.60 still work\n\nShader: [Yildirim Shader](https://mcpedl.com/yildirm-shader-rd) by BatmanBinSuparman49\n\nSupport MB Loader by downloading [my addons on MCPEDL](https://mcpedl.com/user/faizul726)",
     "image": "https://raw.githubusercontent.com/faizul118/app_announcements/637d2a7929cc48a3604d10886bc04924d959482c/images/batman-shader.jpg"
   },
   {
